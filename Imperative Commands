@@ -1,0 +1,13 @@
+PODs
+kubectl run nginx --image=nginx	                          Create a Pod
+kubectl run nginx --image=nginx --port=80	                Create a Pod exposing container port 80
+kubectl run nginx --image=nginx --restart=Never	          Create a standalone Pod
+kubectl run nginx --image=nginx --dry-run=client -o yaml	Generate Pod YAML without creating it
+kubectl get pods	                                        List Pods
+kubectl describe pod nginx	                              Show Pod details
+kubectl logs nginx	                                      View Pod logs
+kubectl logs nginx --previous	                            View previous container logs
+kubectl exec -it nginx -- sh	                            Open a shell inside a container
+kubectl delete pod nginx	                                Delete a Pod
+kubectl delete pods --all	                                Delete all Pods in the current namespace
+kubectl port-forward pod/nginx 8080:80	                  Forward local port to Pod
