@@ -1,2 +1,3 @@
 # K8S
-K8S practice and important scearios.
+K8S Important practice commands
+important scearios.
