@@ -1,0 +1,17 @@
+Command
+What it does
+kubectl create deployment web --image=nginx                                 Create a Deployment.
+kubectl create deployment web --image=nginx --replicas=3                    Create a Deployment with three replicas.
+kubectl create deployment web --image=nginx --dry-run=client -o yaml        Generate Deployment YAML.
+kubectl scale deployment web --replicas=5                                   Set the desired replica count to five.
+kubectl set image deployment/web nginx=nginx:1.25                           Update the image for container nginx.
+kubectl set env deployment/web ENV=prod                                     Set an environment variable.
+kubectl set env deployment/web --from=configmap/app-cfg                     Import all ConfigMap keys as environment variables.
+kubectl set env deployment/web --from=secret/app-secret                     Import Secret keys as environment variables.
+kubectl rollout status deployment/web                                       Wait for rollout status.
+kubectl rollout history deployment/web                                      Show rollout revisions.
+kubectl rollout undo deployment/web                                         Roll back to the previous revision.
+kubectl rollout undo deployment/web --to-revision=2                         Roll back to revision 2.
+kubectl rollout restart deployment/web                                      Restart Pods by triggering a rollout.
+kubectl edit deployment web                                                 Edit the Deployment interactively.
+kubectl delete deployment web                                               Delete the Deployment.
