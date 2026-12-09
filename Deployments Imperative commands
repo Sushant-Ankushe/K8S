@@ -1,5 +1,5 @@
-Command
-What it does
+                Command                                                               What it does
+
 kubectl create deployment web --image=nginx                                 Create a Deployment.
 kubectl create deployment web --image=nginx --replicas=3                    Create a Deployment with three replicas.
 kubectl create deployment web --image=nginx --dry-run=client -o yaml        Generate Deployment YAML.
