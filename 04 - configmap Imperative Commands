@@ -1,0 +1,8 @@
+kubectl create configmap app-cfg --from-literal=ENV=prod        Create a ConfigMap from a literal key-value pair.
+kubectl create configmap app-cfg --from-literal=ENV=prod \
+--from-literal=TIER=web                                         Create a ConfigMap with multiple keys.
+kubectl create configmap app-cfg --from-file=app.properties     Create a ConfigMap from a file.
+kubectl create configmap app-cfg --from-env-file=app.env        Create a ConfigMap from an env file.
+kubectl get configmapsList ConfigMaps.
+kubectl describe configmap app-cfg                               Show ConfigMap data and metadata.
+kubectl delete configmap app-cfg                                 Delete a ConfigMap.
