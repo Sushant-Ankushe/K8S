@@ -1,0 +1,10 @@
+kubectl expose pod nginx --port=80 --target-port=80                Create a Service for a Pod.
+kubectl expose deployment web --port=80 --target-port=80           Expose a Deployment with a Service.
+kubectl expose deployment web --type=NodePort --port=80            Expose the Deployment as NodePort.
+kubectl expose deployment web --type=LoadBalancer --port=80        Expose the Deployment as LoadBalancer.
+kubectl create service clusterip web --tcp=80:80                   Create a ClusterIP Service.
+kubectl create service nodeport web --tcp=80:80                    Create a NodePort Service.
+kubectl create service loadbalancer web --tcp=80:80                Create a LoadBalancer Service.
+kubectl get services                                               List Services.
+kubectl describe service web                                       Show Service details and endpoints.
+kubectl delete service web                                         Delete a Service.
